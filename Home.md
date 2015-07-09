@@ -1,4 +1,4 @@
-Currently the Repository has an Anti-Bribery and Anti-Corruption Policy.  
+Currently this repository has an Anti-Bribery and Anti-Corruption Policy.  
 
 This policy can be extended to:
 
